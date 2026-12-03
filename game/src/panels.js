@@ -190,7 +190,7 @@ function drawSelectedPanel(ctx, world) {
   ctx.fillText(`${def.name} · Lv ${slot.level}`, panel.x + 12, panel.y + 22);
   ctx.fillStyle = '#8a7a5a';
   ctx.font = '12px system-ui, sans-serif';
-  ctx.fillText(`Upkeep $${def.upkeep * slot.level}/day · queue ${slot.queue.length}/${def.queue}`, panel.x + 12, panel.y + 42);
+  ctx.fillText(`Upkeep $${def.upkeep * slot.level}/day`, panel.x + 12, panel.y + 42);
   const upRect = { x: panel.x + panel.w - 190, y: panel.y + 12, w: 88, h: 38 };
   const sellRect = { x: panel.x + panel.w - 94, y: panel.y + 12, w: 82, h: 38 };
   const cost = slot.level < 4 ? upgradeCost(slot.level) : null;

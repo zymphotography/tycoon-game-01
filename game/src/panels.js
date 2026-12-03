@@ -194,7 +194,7 @@ function drawSelectedPanel(ctx, world) {
   const upRect = { x: panel.x + panel.w - 190, y: panel.y + 12, w: 88, h: 38 };
   const sellRect = { x: panel.x + panel.w - 94, y: panel.y + 12, w: 82, h: 38 };
   const cost = slot.level < 4 ? upgradeCost(slot.level) : null;
-  button(ctx, upRect, cost === null ? 'MAX' : `Upgrade $${cost}`, cost !== null && world.money >= cost, '#f2a541');
+  button(ctx, upRect, cost === null ? 'MAX' : `Up $${cost}`, cost !== null && world.money >= cost, '#f2a541');
   button(ctx, sellRect, 'Sell', true, '#e4572e');
 }
 
